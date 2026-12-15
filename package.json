@@ -1,0 +1,13 @@
+{
+  "name": "teja-printing-service",
+  "version": "1.0.0",
+  "description": "Full-stack print order management server and web app for Teja Printing Service with online payment lock and Cash on Delivery support.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
